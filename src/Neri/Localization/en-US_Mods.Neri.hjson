@@ -1,0 +1,17 @@
+Items: {
+	NeriHatItem: {
+		DisplayName: Neri's Hat
+		Tooltip: ""
+	}
+}
+
+Configs: {
+	ClientSideConfiguration: {
+		DisplayName: Client Side Configuration
+
+		EnableHat: {
+			Label: Enable Hat
+			Tooltip: Enables/disables Neri's vanity hat.
+		}
+	}
+}
